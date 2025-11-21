@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Hello, Go installer!")
+	fmt.Println("Hello, Go Plus")
 }
